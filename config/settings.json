@@ -1,0 +1,16 @@
+{
+  "build": "wjms-31ffbb",
+  "stack": [
+    "go",
+    "ruby",
+    "python",
+    "php"
+  ],
+  "flags": {
+    "core": true,
+    "utils": false,
+    "misc": true
+  },
+  "revision": 738,
+  "rev": "e88n-60e3"
+}
